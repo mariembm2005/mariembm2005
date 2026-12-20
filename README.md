@@ -80,7 +80,7 @@ const mariem = {
 
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,angular,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,angular&theme=dark" />
 
 <br/><br/>
 
