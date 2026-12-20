@@ -86,7 +86,7 @@ const mariem = {
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=spring" />
 
 <br/><br/>
 
