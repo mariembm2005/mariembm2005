@@ -104,7 +104,7 @@ const mariem = {
 
 ### 🎨 Design & Development Tools
 
-<img src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,idea&theme=dark" />
+<img src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,idea,pycharm&theme=dark" />
 
 </div>
 
