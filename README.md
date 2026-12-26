@@ -57,7 +57,7 @@ const mariem = {
 ```
 
 - 🎓 Passionate about **software development and technology**
-- 🌱 Currently exploring **React.js and UI/UX Design**
+- 🌱 Currently exploring **Python FastAPI**
 - 💻 Enjoy building **web and mobile applications**
 - 🎨 Interested in creating **beautiful and user-friendly interfaces**
 - 🤝 Open to **freelance opportunities and collaborations**
