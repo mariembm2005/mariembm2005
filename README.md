@@ -8,7 +8,7 @@
 
 # 💜 I'm Mariem Ben Mansour
 
-### Full Stack Developer | UI/UX Enthusiast | Creative Thinker
+### Full Stack Developer | UI/UX Enthusiast
 
 📍 Tunisia 🇹🇳
 
@@ -49,8 +49,7 @@ const mariem = {
         "Software Engineering"
     ],
     currentlyLearning: [
-        "React.js",
-        "UI/UX Design"
+        "Python FastAPI",
     ],
     opportunities: "Open to freelance projects",
     motto: "Create. Learn. Improve. Repeat. ✨"
