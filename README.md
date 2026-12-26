@@ -115,17 +115,15 @@ const mariem = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mariembm2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mariembm2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariembm2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariembm2005&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mariembm2005&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=764BA2&currStreakLabel=A78BFA" />
+<img width="70%" src="https://streak-stats.demolab.com?user=mariembm2005&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
-
-<br/>
 
 <!-- ===================== CONNECT ===================== -->
 
