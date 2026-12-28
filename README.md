@@ -49,7 +49,8 @@ const mariem = {
         "Software Engineering"
     ],
     currentlyLearning: [
-        "Python FastAPI",
+        "Django",
+        "UI UX Design"
     ],
     opportunities: "Open to freelance projects",
     motto: "Create. Learn. Improve. Repeat. ✨"
@@ -57,7 +58,7 @@ const mariem = {
 ```
 
 - 🎓 Passionate about **software development and technology**
-- 🌱 Currently exploring **Python FastAPI**
+- 🌱 Currently exploring **Django and UI UX design**
 - 💻 Enjoy building **web and mobile applications**
 - 🎨 Interested in creating **beautiful and user-friendly interfaces**
 - 🤝 Open to **freelance opportunities and collaborations**
