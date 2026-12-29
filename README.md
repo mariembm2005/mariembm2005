@@ -50,7 +50,8 @@ const mariem = {
     ],
     currentlyLearning: [
         "Python FastAPI",
-        "UI UX Design"
+        "UI UX Design",
+        "Flutter"
     ],
     opportunities: "Open to freelance projects",
     motto: "Create. Learn. Improve. Repeat. ✨"
@@ -58,7 +59,7 @@ const mariem = {
 ```
 
 - 🎓 Passionate about **software development and technology**
-- 🌱 Currently exploring **FastAPI and UI UX design**
+- 🌱 Currently exploring **FastAPI , Flutter and UI UX design**
 - 💻 Enjoy building **web and mobile applications**
 - 🎨 Interested in creating **beautiful and user-friendly interfaces**
 - 🤝 Open to **freelance opportunities and collaborations**
